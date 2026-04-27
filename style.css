@@ -168,18 +168,27 @@ footer p {
 
 .pet{
     position: absolute;
+    top: 285vh;
+    left: 75vw;
     width: 370px;
     height: 370px;
     background-color: rgb(224, 54, 54);
     display: flex;
     flex-direction: column;
     align-items: center;
-    top: 270vh;
-    left: 75vw;
     padding: 20px;
     border-radius: 2em;
     text-align: center;
     border: 3px dashed black;
+}
+
+
+
+.add{
+    border-radius: 8px;
+    position: absolute;
+    top: 295vh;
+    left: 20vw;
 }
 
 button:hover{

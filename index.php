@@ -118,6 +118,7 @@ $acompanhamentos = [
         <?php endforeach; ?>
     </div>
 </div>
+    <img class="add" src="anuncio.png" alt="">
     <div class="pet">
         <h2>Diga oi para o nosso mascote</h2>
     <model-viewer 
